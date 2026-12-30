@@ -14,3 +14,16 @@ h1{font-size:clamp(38px,7vw,60px);margin:96px 0 32px}h2{font-size:32px;margin:96
 .links{display:flex;flex-wrap:wrap;gap:20px}
 footer{padding:120px 0 40px;font-size:14px;color:#65625c;text-align:center}
 @media(max-width:640px){.row{grid-template-columns:1fr}}
+.intro{max-width:700px}.intro h1{margin-bottom:24px}.intro .links{margin-top:32px}
+.proj{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;align-items:center;margin-bottom:80px}
+.proj:nth-of-type(even) .shot{order:2}
+.shot{display:block;position:relative;aspect-ratio:16/10;overflow:hidden;border-radius:6px;background:#e9e5da}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}.shot.fit img{object-fit:contain;background:#fff}
+.video::after{content:"▶";position:absolute;left:16px;bottom:16px;background:#262522;color:#fff;border-radius:99px;padding:6px 18px;font-size:14px}
+@media(max-width:640px){.proj{grid-template-columns:1fr;gap:16px;margin-bottom:56px}.proj:nth-of-type(even) .shot{order:0}}
+
+.player iframe{width:100%;height:100%;border:0;display:block}.player{aspect-ratio:16/9}
+.proj:nth-of-type(even) .shot{order:0}.proj:nth-of-type(even) .media{order:2}.media{min-width:0}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px;margin-top:8px}.thumbs img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:4px}
+@media(max-width:640px){.proj:nth-of-type(even) .media{order:0}}
+.points{margin:12px 0;padding-left:20px}.points li{margin-bottom:6px}
